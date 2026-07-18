@@ -79,9 +79,9 @@ DeviceFileEvents
 - **Date**: August 31, 2024
 
 ## Validated By:
-- **Reviewer Name**: 
-- **Reviewer Contact**: 
-- **Validation Date**: 
+- **Reviewer Name**: Sangwon Yoon
+- **Reviewer Contact**: https://www.linkedin.com/in/sangwon-yoon/
+- **Validation Date**: July 15, 2026
 
 ---
 
